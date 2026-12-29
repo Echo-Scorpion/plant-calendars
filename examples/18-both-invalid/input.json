@@ -1,0 +1,18 @@
+{
+  "calendar": {
+    "version": "sun",
+    "zone": "America/New_York",
+    "weekly": {
+      "sun": [
+        [
+          "00:00",
+          "04:00"
+        ]
+      ]
+    },
+    "cutoff": null,
+    "closed_dates": []
+  },
+  "start": "2026-03-08T02:15-05:00",
+  "end": "2026-11-01T01:30"
+}

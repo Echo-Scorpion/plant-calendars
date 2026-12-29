@@ -1,0 +1,18 @@
+{
+  "calendar": {
+    "version": "island",
+    "zone": "Australia/Lord_Howe",
+    "weekly": {
+      "sun": [
+        [
+          "00:00",
+          "04:00"
+        ]
+      ]
+    },
+    "cutoff": null,
+    "closed_dates": []
+  },
+  "start": "2026-04-05T01:45+11:00",
+  "end": "2026-04-05T01:45+10:30"
+}

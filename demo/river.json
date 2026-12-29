@@ -1,0 +1,43 @@
+{
+  "calendar": {
+    "plant": "River",
+    "zone": "America/Chicago",
+    "version": "river-early",
+    "weekly": {
+      "mon": [["07:30", "15:30"]],
+      "tue": [["07:30", "15:30"]],
+      "wed": [["07:30", "15:30"]],
+      "thu": [["07:30", "15:30"]],
+      "fri": [["07:30", "15:30"]]
+    },
+    "cutoff": "15:00",
+    "resources": {"dock": {}, "line": {}, "inspection": {}},
+    "outages": [
+      {
+        "kind": "maintenance",
+        "resource": "line",
+        "reason": "Change jaws",
+        "start": "2026-01-19T08:10-06:00",
+        "end": "2026-01-19T08:20-06:00"
+      }
+    ]
+  },
+  "as_of": "2026-01-19T09:00-06:00",
+  "start": "2026-01-16T15:00-06:00",
+  "end": "2026-01-19T09:00-06:00",
+  "due_date": "2026-01-15",
+  "arrived": 12,
+  "receipt_event": {
+    "quantity": 12,
+    "effective_at": "2026-01-19T07:30-06:00",
+    "recorded_at": "2026-01-19T07:32-06:00"
+  },
+  "required": 12,
+  "releases": [
+    {"quantity": 12, "effective_at": "2026-01-19T08:01-06:00", "recorded_at": "2026-01-19T08:02-06:00"}
+  ],
+  "inspection_seconds": 1800,
+  "forecast_end": "2026-01-20T15:30-06:00",
+  "machine_free": "2026-01-19T08:09:58-06:00",
+  "kit_checked": "2026-01-19T08:20:02-06:00"
+}

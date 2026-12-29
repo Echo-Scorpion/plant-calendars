@@ -1,0 +1,14 @@
+{
+  "status": "ok",
+  "version": "sun",
+  "calendar_days": 0,
+  "elapsed_minutes": 10,
+  "staffed_minutes": 10,
+  "by_start_date": [
+    [
+      "2026-11-01",
+      10
+    ]
+  ],
+  "first_usable": "2026-11-01T01:55-04:00"
+}

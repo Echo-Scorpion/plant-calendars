@@ -1,0 +1,48 @@
+{
+  "calendar": {
+    "version": "east",
+    "zone": "America/New_York",
+    "weekly": {
+      "tue": [
+        [
+          "08:00",
+          "16:00"
+        ]
+      ]
+    },
+    "revisions": [
+      {
+        "version": "restored",
+        "effective_from": "2026-01-20",
+        "recorded_at": "2026-01-22T18:00Z",
+        "weekly": {
+          "tue": [
+            [
+              "08:00",
+              "16:00"
+            ]
+          ]
+        }
+      },
+      {
+        "version": "closed",
+        "effective_from": "2026-01-20",
+        "recorded_at": "2026-01-21T18:00Z",
+        "weekly": {
+          "tue": [
+            [
+              "08:00",
+              "16:00"
+            ]
+          ]
+        },
+        "closed_dates": [
+          "2026-01-20"
+        ]
+      }
+    ]
+  },
+  "as_of": "2026-01-22T18:00Z",
+  "operation": "receiving",
+  "start": "2026-01-20T08:00-05:00"
+}

@@ -1,0 +1,130 @@
+{
+  "calendar": {
+    "version": "east-day",
+    "zone": "America/New_York",
+    "weekly": {
+      "mon": [
+        [
+          "08:00",
+          "16:00"
+        ]
+      ],
+      "tue": [
+        [
+          "08:00",
+          "16:00"
+        ]
+      ],
+      "wed": [
+        [
+          "08:00",
+          "16:00"
+        ]
+      ],
+      "thu": [
+        [
+          "08:00",
+          "16:00"
+        ]
+      ],
+      "fri": [
+        [
+          "08:00",
+          "16:00"
+        ]
+      ]
+    },
+    "closed_dates": [
+      "2026-01-19"
+    ],
+    "cutoff": "15:00",
+    "resources": {
+      "dock": {},
+      "line": {},
+      "inspection": {}
+    },
+    "outages": [
+      {
+        "kind": "maintenance",
+        "resource": "line",
+        "start": "2026-01-20T08:30-05:00",
+        "end": "2026-01-20T08:45-05:00",
+        "reason": "Guard check"
+      }
+    ],
+    "plant": "Lake",
+    "revisions": [
+      {
+        "effective_from": "2026-01-19",
+        "recorded_at": "2026-01-21T12:00Z",
+        "version": "reopened",
+        "weekly": {
+          "mon": [
+            [
+              "08:00",
+              "16:00"
+            ]
+          ],
+          "tue": [
+            [
+              "08:00",
+              "16:00"
+            ]
+          ],
+          "wed": [
+            [
+              "08:00",
+              "16:00"
+            ]
+          ],
+          "thu": [
+            [
+              "08:00",
+              "16:00"
+            ]
+          ],
+          "fri": [
+            [
+              "08:00",
+              "16:00"
+            ]
+          ]
+        },
+        "cutoff": "15:00",
+        "closed_dates": [],
+        "resources": {
+          "dock": {},
+          "line": {},
+          "inspection": {}
+        }
+      }
+    ]
+  },
+  "as_of": "2026-01-20T09:00-05:00",
+  "start": "2026-01-16T15:30-05:00",
+  "end": "2026-01-20T09:00-05:00",
+  "due_date": "2026-01-16",
+  "arrived": 10,
+  "receipt_event": {
+    "quantity": 10,
+    "effective_at": "2026-01-20T08:00-05:00",
+    "recorded_at": "2026-01-20T08:02-05:00"
+  },
+  "required": 8,
+  "releases": [
+    {
+      "quantity": 6,
+      "effective_at": "2026-01-20T08:30-05:00",
+      "recorded_at": "2026-01-20T08:31-05:00"
+    },
+    {
+      "quantity": 4,
+      "effective_at": "2026-01-20T08:50-05:00",
+      "recorded_at": "2026-01-20T09:05-05:00"
+    }
+  ],
+  "inspection_seconds": 1800,
+  "forecast_end": "2026-01-21T16:00-05:00",
+  "machine_free": "2026-01-20T08:29:58-05:00",
+  "kit_checked": "2026-01-20T08:45:02-05:00"
+}

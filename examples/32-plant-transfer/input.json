@@ -1,0 +1,83 @@
+{
+  "operation": "handoff",
+  "calendar": {
+    "version": "east-day",
+    "zone": "America/New_York",
+    "weekly": {
+      "mon": [
+        [
+          "08:00",
+          "16:00"
+        ]
+      ],
+      "tue": [
+        [
+          "08:00",
+          "16:00"
+        ]
+      ],
+      "wed": [
+        [
+          "08:00",
+          "16:00"
+        ]
+      ],
+      "thu": [
+        [
+          "08:00",
+          "16:00"
+        ]
+      ],
+      "fri": [
+        [
+          "08:00",
+          "16:00"
+        ]
+      ]
+    },
+    "closed_dates": [],
+    "cutoff": "15:00",
+    "plant": "Lake"
+  },
+  "destination": {
+    "version": "central-day",
+    "zone": "America/Chicago",
+    "weekly": {
+      "mon": [
+        [
+          "08:00",
+          "16:00"
+        ]
+      ],
+      "tue": [
+        [
+          "08:00",
+          "16:00"
+        ]
+      ],
+      "wed": [
+        [
+          "08:00",
+          "16:00"
+        ]
+      ],
+      "thu": [
+        [
+          "08:00",
+          "16:00"
+        ]
+      ],
+      "fri": [
+        [
+          "08:00",
+          "16:00"
+        ]
+      ]
+    },
+    "closed_dates": [],
+    "cutoff": "15:00",
+    "plant": "River"
+  },
+  "start": "2026-01-20T08:00-05:00",
+  "transit_seconds": 1800
+}

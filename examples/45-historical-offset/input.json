@@ -1,0 +1,9 @@
+{
+  "operation": "receiving",
+  "calendar": {
+    "zone": "Africa/Monrovia",
+    "version": "port",
+    "weekly": {"fri": [["08:00", "16:00"]]}
+  },
+  "start": "1971-01-01T07:59:58-00:44:30"
+}

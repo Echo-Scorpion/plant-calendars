@@ -1,0 +1,14 @@
+{
+  "status": "ok",
+  "version": "plant-1",
+  "calendar_days": 0,
+  "elapsed_minutes": 61,
+  "staffed_minutes": 61,
+  "by_start_date": [
+    [
+      "2026-01-20",
+      61
+    ]
+  ],
+  "first_usable": "2026-01-20T14:59-05:00"
+}

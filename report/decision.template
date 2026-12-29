@@ -1,0 +1,83 @@
+<section class="decision"$visibility id="state-$key" aria-label="$stage" data-summary="$stage, $stageTime. $status.">
+  <div class="verdict $state">
+    <div class="signal" aria-hidden="true"></div>
+    <h2>$status</h2>
+    <p>$reason</p>
+  </div>
+
+  <div class="duration">
+    <div class="between">
+      <h2>Where the time went</h2>
+      <span class="scope">Fri 16 Jan, 15:30 – Tue 20 Jan, 09:00</span>
+    </div>
+    <div class="scale">
+      <div class="metric"><strong>$elapsed</strong> <span>elapsed min</span></div>
+      <div class="graph">
+        <div class="bar" aria-hidden="true">$clock</div>
+        <div class="legend">
+          <span><i class="eligible"></i>$staffed staffed</span>
+          <span><i class="off"></i>$off off shift</span>
+          <span><i class="closed"></i>$closed closed</span>
+        </div>
+      </div>
+    </div>
+    <div class="scale">
+      <div class="metric"><strong>$staffed</strong> <span>staffed min</span></div>
+      <div class="graph">
+        <div class="bar" aria-hidden="true">$work</div>
+        <div class="legend">
+          <span><i class="eligible"></i>$machine line available</span>
+          <span><i class="maint"></i>$maintenance maintenance</span>
+        </div>
+      </div>
+    </div>
+    <p class="caption">The second bar expands staffed time only. The 15:00 receiving cutoff leaves Friday’s last 30 minutes staffed.</p>
+  </div>
+
+  <div class="callers">
+    <section class="receiving">
+      <h2>Receiving &amp; clearance</h2>
+      <div class="parts" aria-hidden="true">$pieces</div>
+      <div class="quantity"><strong>$cleared of $delivered cleared</strong><span>$required required</span></div>
+      <dl>
+        <div><dt>Dock eligible</dt><dd>$receipt</dd></div>
+        <div><dt>Inspection if received then</dt><dd>$inspection</dd></div>
+        <div><dt>Actual receipt · $received pieces</dt><dd>$actual</dd></div>
+      </dl>
+    </section>
+    <section class="production">
+      <h2>Production</h2>
+      <div class="emphasis"><strong>$machine</strong> eligible line minutes</div>
+      <dl>
+        <div><dt>Eligible kit wait</dt><dd>$kit seconds</dd></div>
+        <div><dt>If inspection clears</dt><dd>$possible</dd></div>
+        <div class="confirmed"><dt>Confirmed opportunity</dt><dd>$confirmed</dd></div>
+      </dl>
+    </section>
+  </div>
+
+  <details>
+    <summary>Inspect the intervals and replay records</summary>
+    <div class="proof">
+      <p>Inspection needs 30 staffed minutes from the first possible receipt in this forecast. The kit wait counts two seconds from 08:29:58 to maintenance and two more from 08:45 to 08:45:02. Only a recorded clearance can confirm enough pieces.</p>
+      <p>All dates use local time at Lake (UTC−05:00). Each row includes its start and excludes its end.</p>
+      <table>
+        <caption>Line availability at $stageTime</caption>
+        <thead><tr><th>Start</th><th>End</th><th>Min</th><th>Explanation</th></tr></thead>
+        <tbody>$rows</tbody>
+      </table>
+      <div class="download">
+        <div><b>Line record · IANA $zone</b><code>$lineid</code></div>
+        <a href="data:application/json;base64,$evidence" download="lake-$key.json">Save line record</a>
+      </div>
+      <p>Replay the line calculation with Plant Calendars $engine. Its staffed minutes apply to the line alone.</p>
+      <pre>plant-calendars --replay lake-$key.json --explain</pre>
+      <div class="download">
+        <div><b>Full handoff · purchasing and production</b><code>$handoffid</code></div>
+        <a href="data:application/json;base64,$handoff" download="lake-$key-handoff.json">Save full handoff</a>
+      </div>
+      <p>From the local project root, give the downloaded file’s path to the caller check. It also verifies the line record.</p>
+      <pre>python -m report.check lake-$key-handoff.json</pre>
+    </div>
+  </details>
+</section>

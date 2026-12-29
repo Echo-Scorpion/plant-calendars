@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools==80.9.0", "wheel==0.45.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "plant-calendars"
+dynamic = ["version"]
+description = "Offline plant staffing, receiving, resource windows and decision replay"
+requires-python = ">=3.13"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE", "LICENSE.tzdata", "THIRD_PARTY.md"]
+authors = [{name = "Echo-Scorpion"}]
+keywords = ["working-time", "manufacturing", "shift-calendar", "zoneinfo"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Office/Business :: Scheduling",
+]
+dependencies = ["tzdata>=2025.3"]
+
+[project.urls]
+Repository = "https://github.com/Echo-Scorpion/plant-calendars"
+Documentation = "https://github.com/Echo-Scorpion/plant-calendars/blob/main/docs/policy.md"
+Issues = "https://github.com/Echo-Scorpion/plant-calendars/issues"
+
+[project.scripts]
+plant-calendars = "plant_calendars.cli:main"
+
+[tool.setuptools]
+packages = ["plant_calendars"]
+include-package-data = false
+
+[tool.setuptools.dynamic]
+version = {attr = "plant_calendars.archive.ENGINE"}
+
+[tool.ruff]
+target-version = "py313"
+line-length = 100
+extend-exclude = ["dist", "build"]

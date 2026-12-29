@@ -1,0 +1,71 @@
+{
+  "calendar": {
+    "version": "east-day",
+    "zone": "America/New_York",
+    "weekly": {
+      "mon": [
+        [
+          "08:00",
+          "16:00"
+        ]
+      ],
+      "tue": [
+        [
+          "08:00",
+          "16:00"
+        ]
+      ],
+      "wed": [
+        [
+          "08:00",
+          "16:00"
+        ]
+      ],
+      "thu": [
+        [
+          "08:00",
+          "16:00"
+        ]
+      ],
+      "fri": [
+        [
+          "08:00",
+          "16:00"
+        ]
+      ]
+    },
+    "closed_dates": [],
+    "cutoff": "15:00",
+    "resources": {
+      "line": {},
+      "dock": {
+        "weekly": {
+          "tue": [
+            [
+              "08:15",
+              "15:00"
+            ]
+          ]
+        }
+      }
+    },
+    "outages": [
+      {
+        "kind": "maintenance",
+        "resource": "line",
+        "start": "2026-01-20T08:30-05:00",
+        "end": "2026-01-20T08:45-05:00",
+        "reason": "Guard check"
+      }
+    ]
+  },
+  "start": "2026-01-20T08:00-05:00",
+  "end": "2026-01-20T09:00-05:00",
+  "resources": [
+    "line",
+    "dock"
+  ],
+  "receiving_resources": [
+    "dock"
+  ]
+}

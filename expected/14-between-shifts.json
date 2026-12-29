@@ -1,0 +1,14 @@
+{
+  "status": "ok",
+  "version": "split",
+  "calendar_days": 0,
+  "elapsed_minutes": 95,
+  "staffed_minutes": 45,
+  "by_start_date": [
+    [
+      "2026-01-20",
+      45
+    ]
+  ],
+  "first_usable": "2026-01-20T13:00-05:00"
+}

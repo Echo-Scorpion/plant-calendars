@@ -1,0 +1,9 @@
+{
+  "operation": "receiving",
+  "calendar": {
+    "zone": "America/New_York",
+    "version": "before-gap",
+    "weekly": {"sun": [["00:10", "01:00"], ["02:30", "06:00"]]}
+  },
+  "start": "2026-03-08T00:09:59-05:00"
+}

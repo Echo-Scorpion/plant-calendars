@@ -1,0 +1,35 @@
+{
+  "operation": "handoff",
+  "calendar": {
+    "version": "sun",
+    "zone": "America/New_York",
+    "weekly": {
+      "sun": [
+        [
+          "00:00",
+          "04:00"
+        ]
+      ]
+    },
+    "cutoff": null,
+    "closed_dates": [],
+    "plant": "Lake"
+  },
+  "destination": {
+    "version": "sun",
+    "zone": "America/Chicago",
+    "weekly": {
+      "sun": [
+        [
+          "00:00",
+          "04:00"
+        ]
+      ]
+    },
+    "cutoff": null,
+    "closed_dates": [],
+    "plant": "River"
+  },
+  "start": "2026-11-01T01:30-04:00",
+  "transit_seconds": 7200
+}

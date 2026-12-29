@@ -1,0 +1,30 @@
+{
+  "operation": "handoff",
+  "calendar": {
+    "version": "east",
+    "zone": "America/New_York",
+    "weekly": {
+      "tue": [
+        [
+          "08:00",
+          "16:00"
+        ]
+      ]
+    }
+  },
+  "start": "2026-01-20T08:00-05:00",
+  "transit_seconds": 1800,
+  "search_days": 0,
+  "destination": {
+    "version": "central",
+    "zone": "America/Chicago",
+    "weekly": {
+      "wed": [
+        [
+          "08:00",
+          "12:00"
+        ]
+      ]
+    }
+  }
+}

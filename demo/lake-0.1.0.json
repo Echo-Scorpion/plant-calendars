@@ -1,0 +1,353 @@
+{
+  "calendar_record": {
+    "engine": "0.1.0",
+    "format": "plant-calendars/1",
+    "id": "095d1f2d8ca64465ed63a585d912f72ad12f7b6c93a634e647bf9b49bd4975ff",
+    "packet": {
+      "as_of": "2026-01-20T09:00-05:00",
+      "calendar": {
+        "closed_dates": [
+          "2026-01-19"
+        ],
+        "cutoff": "15:00",
+        "outages": [
+          {
+            "end": "2026-01-20T08:45-05:00",
+            "kind": "maintenance",
+            "reason": "Guard check",
+            "resource": "line",
+            "start": "2026-01-20T08:30-05:00"
+          }
+        ],
+        "plant": "Lake",
+        "resources": {
+          "dock": {},
+          "inspection": {},
+          "line": {}
+        },
+        "revisions": [],
+        "version": "east-day",
+        "weekly": {
+          "fri": [
+            [
+              "08:00",
+              "16:00"
+            ]
+          ],
+          "mon": [
+            [
+              "08:00",
+              "16:00"
+            ]
+          ],
+          "thu": [
+            [
+              "08:00",
+              "16:00"
+            ]
+          ],
+          "tue": [
+            [
+              "08:00",
+              "16:00"
+            ]
+          ],
+          "wed": [
+            [
+              "08:00",
+              "16:00"
+            ]
+          ]
+        },
+        "zone": "America/New_York"
+      },
+      "end": "2026-01-20T09:00-05:00",
+      "receiving_resources": [
+        "dock"
+      ],
+      "resources": [
+        "line"
+      ],
+      "start": "2026-01-16T15:30-05:00"
+    },
+    "result": {
+      "by_start_date": [
+        [
+          "2026-01-16",
+          30
+        ],
+        [
+          "2026-01-20",
+          45
+        ]
+      ],
+      "calendar_days": 4,
+      "elapsed_minutes": 5370,
+      "first_usable": "2026-01-20T08:00-05:00",
+      "staffed_minutes": 75,
+      "status": "ok",
+      "version": "east-day"
+    },
+    "trace": {
+      "receipt_revision": "east-day",
+      "receipt_utc": "2026-01-20T13:00+00:00",
+      "receiving_wait": [
+        {
+          "end": "2026-01-16T16:00-05:00",
+          "exclusions": [],
+          "past_cutoff": true,
+          "revision": "east-day",
+          "seconds": 1800,
+          "shift_date": "2026-01-16",
+          "start": "2026-01-16T15:30-05:00",
+          "utc": [
+            "2026-01-16T20:30+00:00",
+            "2026-01-16T21:00+00:00"
+          ]
+        },
+        {
+          "end": "2026-01-19T08:00-05:00",
+          "exclusions": [
+            "off_shift"
+          ],
+          "past_cutoff": false,
+          "revision": null,
+          "seconds": 230400,
+          "shift_date": null,
+          "start": "2026-01-16T16:00-05:00",
+          "utc": [
+            "2026-01-16T21:00+00:00",
+            "2026-01-19T13:00+00:00"
+          ]
+        },
+        {
+          "end": "2026-01-19T15:00-05:00",
+          "exclusions": [
+            "closed_date"
+          ],
+          "past_cutoff": false,
+          "revision": "east-day",
+          "seconds": 25200,
+          "shift_date": "2026-01-19",
+          "start": "2026-01-19T08:00-05:00",
+          "utc": [
+            "2026-01-19T13:00+00:00",
+            "2026-01-19T20:00+00:00"
+          ]
+        },
+        {
+          "end": "2026-01-19T16:00-05:00",
+          "exclusions": [
+            "closed_date"
+          ],
+          "past_cutoff": true,
+          "revision": "east-day",
+          "seconds": 3600,
+          "shift_date": "2026-01-19",
+          "start": "2026-01-19T15:00-05:00",
+          "utc": [
+            "2026-01-19T20:00+00:00",
+            "2026-01-19T21:00+00:00"
+          ]
+        },
+        {
+          "end": "2026-01-20T08:00-05:00",
+          "exclusions": [
+            "off_shift"
+          ],
+          "past_cutoff": false,
+          "revision": null,
+          "seconds": 57600,
+          "shift_date": null,
+          "start": "2026-01-19T16:00-05:00",
+          "utc": [
+            "2026-01-19T21:00+00:00",
+            "2026-01-20T13:00+00:00"
+          ]
+        }
+      ],
+      "staffing": [
+        {
+          "end": "2026-01-16T16:00-05:00",
+          "exclusions": [],
+          "past_cutoff": true,
+          "revision": "east-day",
+          "seconds": 1800,
+          "shift_date": "2026-01-16",
+          "start": "2026-01-16T15:30-05:00",
+          "utc": [
+            "2026-01-16T20:30+00:00",
+            "2026-01-16T21:00+00:00"
+          ]
+        },
+        {
+          "end": "2026-01-19T08:00-05:00",
+          "exclusions": [
+            "off_shift"
+          ],
+          "past_cutoff": false,
+          "revision": null,
+          "seconds": 230400,
+          "shift_date": null,
+          "start": "2026-01-16T16:00-05:00",
+          "utc": [
+            "2026-01-16T21:00+00:00",
+            "2026-01-19T13:00+00:00"
+          ]
+        },
+        {
+          "end": "2026-01-19T15:00-05:00",
+          "exclusions": [
+            "closed_date"
+          ],
+          "past_cutoff": false,
+          "revision": "east-day",
+          "seconds": 25200,
+          "shift_date": "2026-01-19",
+          "start": "2026-01-19T08:00-05:00",
+          "utc": [
+            "2026-01-19T13:00+00:00",
+            "2026-01-19T20:00+00:00"
+          ]
+        },
+        {
+          "end": "2026-01-19T16:00-05:00",
+          "exclusions": [
+            "closed_date"
+          ],
+          "past_cutoff": true,
+          "revision": "east-day",
+          "seconds": 3600,
+          "shift_date": "2026-01-19",
+          "start": "2026-01-19T15:00-05:00",
+          "utc": [
+            "2026-01-19T20:00+00:00",
+            "2026-01-19T21:00+00:00"
+          ]
+        },
+        {
+          "end": "2026-01-20T08:00-05:00",
+          "exclusions": [
+            "off_shift"
+          ],
+          "past_cutoff": false,
+          "revision": null,
+          "seconds": 57600,
+          "shift_date": null,
+          "start": "2026-01-19T16:00-05:00",
+          "utc": [
+            "2026-01-19T21:00+00:00",
+            "2026-01-20T13:00+00:00"
+          ]
+        },
+        {
+          "end": "2026-01-20T08:30-05:00",
+          "exclusions": [],
+          "past_cutoff": false,
+          "revision": "east-day",
+          "seconds": 1800,
+          "shift_date": "2026-01-20",
+          "start": "2026-01-20T08:00-05:00",
+          "utc": [
+            "2026-01-20T13:00+00:00",
+            "2026-01-20T13:30+00:00"
+          ]
+        },
+        {
+          "end": "2026-01-20T08:45-05:00",
+          "exclusions": [
+            "maintenance (line): Guard check"
+          ],
+          "past_cutoff": false,
+          "revision": "east-day",
+          "seconds": 900,
+          "shift_date": "2026-01-20",
+          "start": "2026-01-20T08:30-05:00",
+          "utc": [
+            "2026-01-20T13:30+00:00",
+            "2026-01-20T13:45+00:00"
+          ]
+        },
+        {
+          "end": "2026-01-20T09:00-05:00",
+          "exclusions": [],
+          "past_cutoff": false,
+          "revision": "east-day",
+          "seconds": 900,
+          "shift_date": "2026-01-20",
+          "start": "2026-01-20T08:45-05:00",
+          "utc": [
+            "2026-01-20T13:45+00:00",
+            "2026-01-20T14:00+00:00"
+          ]
+        }
+      ]
+    },
+    "zones": {
+      "America/New_York": {
+        "release": "2026f",
+        "sha256": "d7f2206b3a45989fc9ad63d558922532fa7352280d5f87176bf1db79cb1d1fa9",
+        "tzif": "VFppZjIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAEAAAAAAAAAVFppZjIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACvAAAABQAAABT/////XgPwkP////+eph5w/////5+662D/////oIYAcP////+hms1g/////6Jl4nD/////o4Pp4P////+kaq5w/////6U1p2D/////plPK8P////+nFYlg/////6gzrPD/////qP6l4P////+qE47w/////6reh+D/////q/Nw8P////+svmng/////63TUvD/////rp5L4P////+vszTw/////7B+LeD/////sZxRcP////+yZ0pg/////7N8M3D/////tEcsYP////+1XBVw/////7YnDmD/////tzv3cP////+4BvBg/////7kb2XD/////uebSYP////+7BPXw/////7vGtGD/////vOTX8P////+9r9Dg/////77EufD/////v4+y4P/////ApJvw/////8FvlOD/////woR98P/////DT3bg/////8RkX/D/////xS9Y4P/////GTXxw/////8cPOuD/////yC1ecP/////I+Fdg/////8oNQHD/////ytg5YP/////LiPBw/////9Ij9HD/////0mD74P/////TdeTw/////9RA3eD/////1VXG8P/////WIL/g/////9c1qPD/////2ACh4P/////ZFYrw/////9ngg+D/////2v6ncP/////bwGXg/////9zeiXD/////3amCYP/////evmtw/////9+JZGD/////4J5NcP/////haUZg/////+J+L3D/////40koYP/////kXhFw/////+VXLuD/////5kct8P/////nNxDg/////+gnD/D/////6Rby4P/////qBvHw/////+r21OD/////6+bT8P/////s1rbg/////+3GtfD/////7r/TYP/////vr9Jw//////CftWD/////8Y+0cP/////yf5dg//////NvlnD/////9F95YP/////1T3hw//////Y/W2D/////9y9acP/////4KHfg//////kPPHD/////+ghZ4P/////6+Fjw//////voO+D//////Ng68P/////9yB3g//////64HPD//////6f/4AAAAAAAl/7wAAAAAAGH4eAAAAAAAnfg8AAAAAADcP5gAAAAAARg/XAAAAAABVDgYAAAAAAGQN9wAAAAAAcwwmAAAAAAB40ZcAAAAAAJEKRgAAAAAAmtlPAAAAAACvCGYAAAAAAL4IVwAAAAAAzZouAAAAAADcBncAAAAAAOuYTgAAAAAA+pg/AAAAAAEJlm4AAAAAARiWXwAAAAABJ5SOAAAAAAE2lH8AAAAAAUWSrgAAAAABVJKfAAAAAAFjkM4AAAAAAXKQvwAAAAABgiKWAAAAAAGQjt8AAAAAAaAgtgAAAAABryCnAAAAAAG+HtYAAAAAAc0exwAAAAAB3Bz2AAAAAAHrHOcAAAAAAfobFgAAAAACB2APAAAAAAIYGTYAAAAAAiVeLwAAAAACNqr+AAAAAAJDXE8AAAAAAlSpHgAAAAACYVpvAAAAAAJypz4AAAAAAn/sNwAAAAACkKVeAAAAAAKd6lcAAAAAAq6jfgAAAAACu+h3AAAAAALNNUYAAAAAAtnmlwAAAAAC6zNmAAAAAAL35LcAAAAAAwkxhgAAAAADFnZ/AAAAAAMnL6YAAAAAAzR0nwAAAAADRS3GAAAAAANScr8AAAAAA2Mr5gAAAAADcHDfAAAAAAOBva4AAAAAA45u/wAAAAADn7vOAAAAAAOsbR8AAAAAA7257gAAAAADyv7nAAAAAAPbuA4AAAAAA+j9BwAAAAAD+bYuAAAAAAQG+ycAAAAABBhH9gAAAAAEJPlHAAAAAAQ2RhYAAAAABEL3ZwAAAAAEVEQ2AAAAAARfOo8AIBAgECAQIBAgECAQIBAgECAQIBAgECAQIBAgECAQIBAgECAQIBAgECAQIBAgECAQIDBAIBAgECAQIBAgECAQIBAgECAQIBAgECAQIBAgECAQIBAgECAQIBAgECAQIBAgECAQIBAgECAQIBAgECAQIBAgECAQIBAgECAQIBAgECAQIBAgECAQIBAgECAQIBAgECAQIBAgECAQIBAgECAQIBAgECAQIBAgECAQIBAgH//7qeAAD//8fAAQT//7mwAAj//8fAAQz//8fAARBMTVQARURUAEVTVABFV1QARVBUAApFU1Q1RURULE0zLjIuMCxNMTEuMS4wCg=="
+      }
+    }
+  },
+  "decision": {
+    "as_of": "2026-01-20T09:00-05:00",
+    "conditional_line_ready": "2026-01-20T08:45:02-05:00",
+    "confirmed_line_ready": null,
+    "inspection_estimate": "2026-01-20T08:30-05:00",
+    "policy_id": "6a15c85eb165717747f4c23ebaa3f0755247459e1fd0c394fec04bff43f76f50",
+    "purchasing": {
+      "arrived_on_time": true,
+      "cleared": 6,
+      "receipt": "2026-01-20T08:00-05:00",
+      "received": 10,
+      "received_at": "2026-01-20T08:00-05:00",
+      "release_for_required_quantity": null,
+      "short": 2
+    },
+    "timer": {
+      "eligible_wait_seconds": 4,
+      "machine_intervals": [
+        [
+          "2026-01-16T15:30-05:00",
+          "2026-01-16T16:00-05:00"
+        ],
+        [
+          "2026-01-20T08:00-05:00",
+          "2026-01-20T08:30-05:00"
+        ],
+        [
+          "2026-01-20T08:45-05:00",
+          "2026-01-20T09:00-05:00"
+        ]
+      ],
+      "machine_seconds": 4500,
+      "staffed_seconds": 5400
+    },
+    "zone_release": "2026f"
+  },
+  "format": "handoff/2",
+  "id": "e1abf029d54ce417dcf5a006a75a2c3c9c9a2803eac1487df44f6266a2e923f5",
+  "inputs": {
+    "arrived": 10,
+    "due_date": "2026-01-16",
+    "forecast_end": "2026-01-21T16:00-05:00",
+    "inspection_seconds": 1800,
+    "kit_checked": "2026-01-20T08:45:02-05:00",
+    "machine_free": "2026-01-20T08:29:58-05:00",
+    "receipt_event": {
+      "effective_at": "2026-01-20T08:00-05:00",
+      "quantity": 10,
+      "recorded_at": "2026-01-20T08:02-05:00"
+    },
+    "releases": [
+      {
+        "effective_at": "2026-01-20T08:30-05:00",
+        "quantity": 6,
+        "recorded_at": "2026-01-20T08:31-05:00"
+      }
+    ],
+    "required": 8
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "status": "ok",
+  "version": "island",
+  "calendar_days": 0,
+  "elapsed_minutes": 30,
+  "staffed_minutes": 30,
+  "by_start_date": [
+    [
+      "2026-04-05",
+      30
+    ]
+  ],
+  "first_usable": "2026-04-05T01:45+11:00"
+}

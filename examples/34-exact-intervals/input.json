@@ -1,0 +1,32 @@
+{
+  "operation": "intervals",
+  "calendar": {
+    "version": "east",
+    "zone": "America/New_York",
+    "weekly": {
+      "tue": [
+        [
+          "08:00",
+          "16:00"
+        ]
+      ]
+    },
+    "resources": {
+      "line": {}
+    },
+    "outages": [
+      {
+        "kind": "maintenance",
+        "reason": "Jig reset",
+        "start": "2026-01-20T08:00:02-05:00",
+        "end": "2026-01-20T08:00:09-05:00",
+        "resource": "line"
+      }
+    ]
+  },
+  "start": "2026-01-20T08:00-05:00",
+  "end": "2026-01-20T08:00:12-05:00",
+  "resources": [
+    "line"
+  ]
+}

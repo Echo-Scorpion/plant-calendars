@@ -1,0 +1,14 @@
+{
+  "status": "ok",
+  "version": "east-day",
+  "calendar_days": 0,
+  "elapsed_minutes": 1,
+  "staffed_minutes": 1,
+  "by_start_date": [
+    [
+      "2026-01-20",
+      1
+    ]
+  ],
+  "first_usable": "2026-01-21T08:00-05:00"
+}

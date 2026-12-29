@@ -1,0 +1,23 @@
+{
+  "status": "ok",
+  "version": "east",
+  "calendar_days": 0,
+  "elapsed_seconds": 12,
+  "staffed_seconds": 5,
+  "by_start_date_seconds": [
+    [
+      "2026-01-20",
+      5
+    ]
+  ],
+  "intervals": [
+    [
+      "2026-01-20T08:00-05:00",
+      "2026-01-20T08:00:02-05:00"
+    ],
+    [
+      "2026-01-20T08:00:09-05:00",
+      "2026-01-20T08:00:12-05:00"
+    ]
+  ]
+}

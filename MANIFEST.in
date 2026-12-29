@@ -1,0 +1,127 @@
+# Replace automatic file discovery with the reviewed source list.
+global-exclude *
+include plant_calendars.egg-info/PKG-INFO plant_calendars.egg-info/SOURCES.txt
+include plant_calendars.egg-info/dependency_links.txt plant_calendars.egg-info/entry_points.txt
+include plant_calendars.egg-info/requires.txt plant_calendars.egg-info/top_level.txt
+
+include LICENSE
+include NOTICE
+include LICENSE.tzdata
+include THIRD_PARTY.md
+include README.md
+include SPEC.md
+include CONTRIBUTING.md
+include SECURITY.md
+include CODE_OF_CONDUCT.md
+include pyproject.toml
+include MANIFEST.in
+include requirements-dev.txt
+include requirements-tzdata.txt
+include requirements-tzdata-old.txt
+include app.py
+include verify.py
+include plant_calendars/__init__.py
+include plant_calendars/__main__.py
+include plant_calendars/amend.py
+include plant_calendars/archive.py
+include plant_calendars/calendar.py
+include plant_calendars/cli.py
+include plant_calendars/clock.py
+include plant_calendars/history.py
+include plant_calendars/packet.py
+include plant_calendars/policy.py
+include plant_calendars/results.py
+include plant_calendars/review.py
+include tests/__init__.py
+include tests/minute_reference.py
+include tests/test_amendments.py
+include tests/test_archive.py
+include tests/test_consumers.py
+include tests/test_contract.py
+include tests/test_decision_handoff.py
+include tests/test_differential.py
+include tests/test_documentation.py
+include tests/test_forecast.py
+include tests/test_history.py
+include tests/test_precision.py
+include tests/test_preview.py
+include tests/test_reference.py
+include tests/test_resolution_scope.py
+include tests/test_review.py
+include tests/test_rules.py
+include tests/test_scope.py
+include tests/test_time.py
+include docs/policy.md
+include docs/cases.md
+include docs/handoff.md
+include docs/verification.md
+include docs/troubleshooting.md
+include demo/__init__.py
+include demo/__main__.py
+include demo/production.py
+include demo/purchasing.py
+include demo/scenario.py
+include demo/coordination.json
+include demo/holiday.json
+include demo/lake-0.1.0.json
+include demo/reopen.json
+include demo/river.json
+include demo/havana/input.json
+include report/README.md
+include report/check.py
+include report/decision.template
+include report/fold.py
+include report/page.template
+include report/render.py
+include report/verify.py
+include report/zones.py
+include tools/__init__.py
+include tools/artifacts.py
+include tools/check_package.py
+include tools/check_zones.py
+
+include examples/01-friday-holiday/input.json expected/01-friday-holiday.json
+include examples/02-exact-cutoff/input.json expected/02-exact-cutoff.json
+include examples/03-one-minute-earlier/input.json expected/03-one-minute-earlier.json
+include examples/04-overnight/input.json expected/04-overnight.json
+include examples/05-spring-forward/input.json expected/05-spring-forward.json
+include examples/06-fall-back/input.json expected/06-fall-back.json
+include examples/07-two-ones/input.json expected/07-two-ones.json
+include examples/08-ambiguous-local/input.json expected/08-ambiguous-local.json
+include examples/09-missing-hour/input.json expected/09-missing-hour.json
+include examples/10-impossible-offset/input.json expected/10-impossible-offset.json
+include examples/11-split-shift/input.json expected/11-split-shift.json
+include examples/12-holiday-removed/input.json expected/12-holiday-removed.json
+include examples/13-empty-window/input.json expected/13-empty-window.json
+include examples/14-between-shifts/input.json expected/14-between-shifts.json
+include examples/15-one-minute-window/input.json expected/15-one-minute-window.json
+include examples/16-search-exhausted/input.json expected/16-search-exhausted.json
+include examples/17-ambiguous-end/input.json expected/17-ambiguous-end.json
+include examples/18-both-invalid/input.json expected/18-both-invalid.json
+include examples/19-half-hour-fold/input.json expected/19-half-hour-fold.json
+include examples/20-emergency-overnight/input.json expected/20-emergency-overnight.json
+include examples/21-line-maintenance/input.json expected/21-line-maintenance.json
+include examples/22-overlapping-closures/input.json expected/22-overlapping-closures.json
+include examples/23-resource-intersection/input.json expected/23-resource-intersection.json
+include examples/24-before-correction/input.json expected/24-before-correction.json
+include examples/25-after-correction/input.json expected/25-after-correction.json
+include examples/26-effective-shift/input.json expected/26-effective-shift.json
+include examples/27-recorded-shutdown/input.json expected/27-recorded-shutdown.json
+include examples/28-resume-at-lunch/input.json expected/28-resume-at-lunch.json
+include examples/29-continuous-inspection/input.json expected/29-continuous-inspection.json
+include examples/30-no-fit/input.json expected/30-no-fit.json
+include examples/31-checked-seconds/input.json expected/31-checked-seconds.json
+include examples/32-plant-transfer/input.json expected/32-plant-transfer.json
+include examples/33-transit-across-fall/input.json expected/33-transit-across-fall.json
+include examples/34-exact-intervals/input.json expected/34-exact-intervals.json
+include examples/35-dock-seconds/input.json expected/35-dock-seconds.json
+include examples/36-line-holiday/input.json expected/36-line-holiday.json
+include examples/37-resource-overnight/input.json expected/37-resource-overnight.json
+include examples/38-closed-destination/input.json expected/38-closed-destination.json
+include examples/39-touching-shifts/input.json expected/39-touching-shifts.json
+include examples/40-reversed-labels/input.json expected/40-reversed-labels.json
+include examples/41-overnight-cutoff/input.json expected/41-overnight-cutoff.json
+include examples/42-corrected-twice/input.json expected/42-corrected-twice.json
+include examples/43-one-minute-cutoff-edit/input.json expected/43-one-minute-cutoff-edit.json
+include examples/44-earlier-receipt/input.json expected/44-earlier-receipt.json
+include examples/45-historical-offset/input.json expected/45-historical-offset.json
