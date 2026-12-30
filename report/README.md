@@ -30,6 +30,90 @@ seconds and two pieces short in the first view. Each record contains the zone ru
 and evidence visible by that observation. Use trusted files and compare their IDs to
 your retained originals. Checksums alone do not authenticate an author.
 
+## Review recurring calendar edits
+
+From the checkout or source archive, list the [windows to check](../demo/windows.json)
+once. Keep one [base policy](../demo/reopen.json) for all of them. Pass a
+different [amendment](../demo/holiday.json) for each proposal. No records,
+temporary files or browser are needed.
+
+```sh
+python -m report.impact demo/reopen.json demo/windows.json demo/holiday.json
+python -m report.impact demo/reopen.json demo/windows.json demo/holiday.json --json
+```
+
+The shipment loses Monday’s 480 minutes. Friday’s 30 and Tuesday’s 60 remain.
+Receipt moves from Monday to Tuesday at 08:00, increasing wait from 3,870 to
+5,310 minutes. The protected Tuesday 15:00 arrival still waits 1,020 minutes
+until Wednesday. The cutoff leaves 60 staffed minutes on Tuesday.
+
+Each entry in `windows` names a [minute request](../docs/policy.md#json-operations)
+with its own start, end, resources and optional observation cutoff. Omit the
+calendar from each request. Use `protect` to list neighbors whose operational
+timing must stay the same. Identical requests share one calculation and list
+all caller names. Different scopes and observation cutoffs stay separate.
+
+| Exit | Meaning |
+|---|---|
+| 0 | All comparisons ran and every protected timing stayed the same. |
+| 1 | A protected result or actual staffed UTC interval changed. Review the named windows. |
+| 2 | Invalid input or no comparable answer. Correct the named reading, policy or search horizon before relying on the review. |
+
+An edit can change the version label or explanation without moving a time.
+The guard ignores those changes alone. It catches an hour of line time moving
+from 08:00–09:00 to 09:00–10:00 even when both totals and the receipt agree.
+The short report shows the proposed owners and the old and new slots for an
+equal-duration move. Use `--json` for both full traces and decision identifiers.
+Neither command applies the edit or grants clearance.
+
+In a script, check the exit status or read `protected_changes` in the JSON.
+`outcomes_changed` counts changes to result fields other than the version.
+It can be zero when the available intervals move. `availability_changes`
+counts those interval changes. Counts refer to distinct requests, while
+`protected_changes` lists the affected protected names.
+
+This review calculates both sides with the installed zone data. To check an
+actual past promise, use the [saved-record workflow](../docs/policy.md#keep-the-original-decision).
+
+### Keep an existing line closure
+
+An [amendment](../docs/policy.md#review-a-small-change) replaces each named
+resource definition in full. Start with the [line holiday](../examples/36-line-holiday/input.json).
+Give the dock the plant schedule. Move an ordinary Tuesday's 45 minutes
+earlier and protect the previous Tuesday's line closure and the dock.
+
+```python
+import json
+from pathlib import Path
+from report.impact import review
+
+case = json.loads(Path("examples/36-line-holiday/input.json").read_bytes())
+base = case["calendar"]
+base["resources"]["dock"] = {}
+line = base["resources"]["line"]
+work = {"start": "2026-01-27T08:00", "end": "2026-01-27T09:00",
+        "resources": ["line"], "receiving_resources": ["dock"]}
+windows = {
+    "line": work,
+    "shutdown": {**work, "start": case["start"], "end": case["end"]},
+    "dock": {**work, "resources": ["dock"]},
+}
+plan = {"windows": windows, "protect": ["shutdown", "dock"]}
+hours = {**line["weekly"], "tue": [["08:00", "08:45"]]}
+
+lost = review(base, plan, {"resources": {"line": {"weekly": hours}}})
+assert lost["protected_changes"] == ["shutdown"]
+kept = review(base, plan, {"resources": {"line": {**line, "weekly": hours}}})
+assert kept["protected_changes"] == []
+assert kept["availability_changes"] == 1
+```
+
+The first proposal omits the existing closed dates. It would turn zero line
+minutes into 45 on January 20. The second copies the resource first and keeps
+the closure. On January 27 the opportunity moves from 08:15–09:00 to
+08:00–08:45. The dock retains all 60 minutes. Include every exception you
+need to protect in the review plan. Unlisted windows are outside this check.
+
 ## Rebuild and verify
 
 The source archive includes the generator and templates. The wheel contains only the library,
@@ -87,3 +171,42 @@ The observations and engine use the same IANA data. This tests the interpretatio
 those rules. It cannot establish their accuracy for any plant. Names include aliases,
 and daily sampling could miss two cancelling transitions within one day. The results
 apply only to the surveyed year and provider.
+
+## Change one weekday without dropping closures
+
+When a line already has its own schedule, keep the policy and named windows
+from [the closure example](#keep-an-existing-line-closure). From the checkout
+or source archive, use the following call for each proposed shift change.
+
+```python
+from report.weekday import review_weekday
+from report.impact import summary
+
+result = review_weekday(base, plan, "line", "tue", [["08:00", "08:45"]])
+print(summary(result))
+assert result["protected_changes"] == []
+assert result["availability_changes"] == 1
+line_window = next(row for row in result["decisions"] if "line" in row["names"])
+slots = [(s["start"], s["end"]) for s in line_window["after_trace"]["staffing"]
+         if not s["exclusions"]]
+assert slots == [("2026-01-27T08:00-05:00", "2026-01-27T08:45-05:00")]
+```
+
+The new slot is 08:00–08:45 on January 27. The earlier closure stays at zero
+and the dock retains 60 minutes. Check the actual slot in the report.
+A different 45-minute shift could also leave the protected windows unchanged.
+Run `python -m unittest -v tests.test_weekday` for an example with a second
+weekday and another closed date outside the displayed windows.
+
+Pass the **complete list of shifts for that weekday**. Use two pairs for a
+split shift, or `[]` to remove that weekday's hours. Each call draws the
+other days and closed dates from the supplied calendar. Pass the current
+policy on every call. The helper only compares proposals and never saves one.
+Include a staffing window spanning the old and new hours on a normal
+occurrence of the edited weekday. A plan showing only Wednesdays or closed
+Tuesdays could miss a Tuesday edit entirely. Totals can also match when
+two proposed shifts use different slots. Check the intervals as shown above.
+
+A resource that inherits plant hours needs an explicit schedule before using
+this shortcut. Use a [dated amendment](../docs/policy.md#review-a-small-change)
+for calendars with schedule revisions.

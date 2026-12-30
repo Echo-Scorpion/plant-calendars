@@ -41,6 +41,7 @@
 !/tests/test_documentation.py
 !/tests/test_forecast.py
 !/tests/test_history.py
+!/tests/test_impact.py
 !/tests/test_precision.py
 !/tests/test_preview.py
 !/tests/test_reference.py
@@ -70,11 +71,13 @@
 !/demo/lake-0.1.0.json
 !/demo/reopen.json
 !/demo/river.json
+!/demo/windows.json
 !/demo/havana/input.json
 !/report/README.md
 !/report/check.py
 !/report/decision.template
 !/report/fold.py
+!/report/impact.py
 !/report/page.template
 !/report/render.py
 !/report/verify.py
@@ -90,3 +93,6 @@
 !/examples/[0-9][0-9]-*/input.json
 !/expected/
 !/expected/[0-9][0-9]-*.json
+
+!/report/weekday.py
+!/tests/test_weekday.py
