@@ -43,6 +43,7 @@ include tests/test_differential.py
 include tests/test_documentation.py
 include tests/test_forecast.py
 include tests/test_history.py
+include tests/test_impact.py
 include tests/test_precision.py
 include tests/test_preview.py
 include tests/test_reference.py
@@ -66,11 +67,13 @@ include demo/holiday.json
 include demo/lake-0.1.0.json
 include demo/reopen.json
 include demo/river.json
+include demo/windows.json
 include demo/havana/input.json
 include report/README.md
 include report/check.py
 include report/decision.template
 include report/fold.py
+include report/impact.py
 include report/page.template
 include report/render.py
 include report/verify.py
@@ -125,3 +128,6 @@ include examples/42-corrected-twice/input.json expected/42-corrected-twice.json
 include examples/43-one-minute-cutoff-edit/input.json expected/43-one-minute-cutoff-edit.json
 include examples/44-earlier-receipt/input.json expected/44-earlier-receipt.json
 include examples/45-historical-offset/input.json expected/45-historical-offset.json
+
+include report/weekday.py
+include tests/test_weekday.py

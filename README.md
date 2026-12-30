@@ -95,6 +95,18 @@ clock rules and observation time. Comparison can also evaluate new facts or zone
 See [reviewing a small edit](docs/policy.md#review-a-small-change) to change one
 part of a schedule.
 
+For recurring reviews, keep the [named windows](demo/windows.json) with the
+two callers and reuse them for the next edit. From the checkout or source
+archive, compare the proposed Monday closure with the open schedule.
+
+```sh
+python -m report.impact demo/reopen.json demo/windows.json demo/holiday.json
+```
+
+Staffing falls from 570 to 90 minutes. The protected Tuesday cutoff stays
+unchanged. The [review command](report/README.md#review-recurring-calendar-edits)
+also detects a moved shift with the same number of available minutes.
+
 ## Try a repeated hour or a production decision
 
 ```sh
